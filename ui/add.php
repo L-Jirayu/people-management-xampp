@@ -39,7 +39,7 @@ if ($_SERVER['REQUEST_METHOD']==='POST'){
   <link rel="stylesheet" href="/hr-system/assets/style.css">
 </head>
 <body>
-  <div class="container">
+  <div class="container" >
     <div class="header">
       <div>
         <h1>เพิ่มพนักงาน</h1>
@@ -50,7 +50,7 @@ if ($_SERVER['REQUEST_METHOD']==='POST'){
       </div>
     </div>
 
-    <div class="card" style="max-width:820px">
+    <div class="card">
       <?php if($error): ?>
         <div class="subtitle" style="color:#9b1c1c; margin-bottom:12px"><?php echo h($error); ?></div>
       <?php endif; ?>

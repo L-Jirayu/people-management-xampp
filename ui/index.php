@@ -65,8 +65,14 @@ $me = current_user();
         <table>
           <thead>
             <tr>
-              <th>ID</th><th>Emp Code</th><th>Name</th><th>Email</th>
-              <th>Position</th><th>Salary</th><th>Status</th><th class="right">Actions</th>
+              <th>ID</th>
+              <th>Emp Code</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Position</th>
+              <th>Salary</th>
+              <th>Status</th>
+              <th>Actions</th>
             </tr>
           </thead>
           <tbody>
@@ -77,9 +83,9 @@ $me = current_user();
               <td><?php echo h($r['first_name'].' '.$r['last_name']); ?></td>
               <td><?php echo h($r['email']); ?></td>
               <td><?php echo h($r['position']); ?></td>
-              <td><?php echo h($r['salary']); ?></td>
-              <td><span class="badge <?php echo $r['status']==='active'?'':'gray'; ?>"><?php echo h($r['status']); ?></span></td>
-              <td class="right">
+              <td><?php echo number_format($r['salary'],2); ?></td>
+              <td><span class="badge status <?php echo $r['status']==='active'?'':'gray'; ?>"><?php echo h($r['status']); ?></span></td>
+              <td>
                 <a class="btn" href="edit.php?id=<?php echo (int)$r['id']; ?>">Edit</a>
                 <form method="post" style="display:inline">
                   <input type="hidden" name="action" value="delete">

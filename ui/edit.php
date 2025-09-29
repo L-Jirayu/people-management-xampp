@@ -61,7 +61,7 @@ $emp = $stmt->fetch();
       </div>
     </div>
 
-    <div class="card" style="max-width:820px">
+    <div class="card">
       <?php if($error): ?>
         <div class="subtitle" style="color:#9b1c1c; margin-bottom:12px"><?php echo h($error); ?></div>
       <?php endif; ?>
